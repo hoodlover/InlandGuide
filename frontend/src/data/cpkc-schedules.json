@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-11-27",
-  "pulledAt": "2026-11-27T23:17:18.511Z",
+  "pulledAt": "2026-11-29T22:04:23.116Z",
   "ports": {
     "montreal": {
       "name": "Port of Montreal",
@@ -693,7 +693,9 @@
             "Vancouver": "Dec-12"
           }
         }
-      ]
+      ],
+      "parseError": "[montreal-racine] HTTP 404 fetching https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/racine-cutoff.pdf",
+      "notUpdatedAt": "2026-11-29T22:04:23.116Z"
     },
     "montreal-cast": {
       "name": "Montreal — Cast",
@@ -1081,7 +1083,9 @@
             "Vancouver": "Dec-11"
           }
         }
-      ]
+      ],
+      "parseError": "[montreal-cast] HTTP 404 fetching https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/cast-cutoff.pdf",
+      "notUpdatedAt": "2026-11-29T22:04:23.116Z"
     },
     "montreal-viau": {
       "name": "Montreal — Viau",
@@ -1373,7 +1377,9 @@
             "Vancouver": "Dec-08"
           }
         }
-      ]
+      ],
+      "parseError": "[montreal-viau] HTTP 404 fetching https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/viau-cutoff.pdf",
+      "notUpdatedAt": "2026-11-29T22:04:23.116Z"
     },
     "metro-vancouver": {
       "name": "Port of Metro Vancouver",
@@ -3349,7 +3355,9 @@
             "ARCADIA": "17-Dec"
           }
         }
-      ]
+      ],
+      "parseError": "[prince-rupert] HTTP 404 fetching https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/princerupert-cutoff-erd.pdf",
+      "notUpdatedAt": "2026-11-29T22:04:23.116Z"
     },
     "centerm": {
       "name": "Centerm",
@@ -3931,7 +3939,9 @@
             "SASKATOON": "Dec-13"
           }
         }
-      ]
+      ],
+      "parseError": "[centerm] HTTP 404 fetching https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/centerm-cutoff-erd.pdf",
+      "notUpdatedAt": "2026-11-29T22:04:23.116Z"
     }
   }
 }
