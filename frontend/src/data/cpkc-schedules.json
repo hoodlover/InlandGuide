@@ -1,12 +1,12 @@
 {
   "generatedAt": "2026-12-02",
-  "pulledAt": "2026-12-02T12:59:06.825Z",
+  "pulledAt": "2026-12-03T17:05:57.388Z",
   "ports": {
     "montreal": {
       "name": "Port of Montreal",
       "rail": "CPKC",
-      "runDate": "Mon 30-Nov",
-      "generatedAt": "2026-11-30",
+      "runDate": "Wed 2-Dec",
+      "generatedAt": "2026-12-02",
       "cities": [
         "Vancouver",
         "Edmonton",
@@ -143,39 +143,20 @@
         {
           "vessel": "GLASGOW EXPRESS",
           "terminal": "Racine",
-          "eta": "Mon 21-Dec",
-          "etd": "Wed 23-Dec",
-          "railPortCutoff": "Mon 21-Dec",
+          "eta": "Tue 22-Dec",
+          "etd": "Thu 24-Dec",
+          "railPortCutoff": "Tue 22-Dec",
           "comments": "",
           "cutoffs": {
-            "Vancouver": "Mon 14-Dec 18:30",
-            "Edmonton": "Mon 14-Dec 17:00",
-            "Calgary": "Mon 14-Dec 23:00",
-            "Regina": "Tue 15-Dec 17:00",
-            "Winnipeg": "Tue 15-Dec 15:00",
-            "Vaughan": "Sat 19-Dec 13:00",
-            "Minneapolis": "Wed 16-Dec 12:00",
-            "Bensenville": "Thu 17-Dec 17:00",
-            "Detroit": "Thu 17-Dec 15:00"
-          }
-        },
-        {
-          "vessel": "MSC WEST V",
-          "terminal": "Viau",
-          "eta": "Sat 28-Nov",
-          "etd": "Mon 30-Nov",
-          "railPortCutoff": "Thu 26-Nov",
-          "comments": "",
-          "cutoffs": {
-            "Vancouver": "Sat 21-Nov 18:30",
-            "Edmonton": "Sat 21-Nov 17:00",
-            "Calgary": "Sat 21-Nov 23:00",
-            "Regina": "Sat 21-Nov 17:00",
-            "Winnipeg": "Sat 21-Nov 15:00",
-            "Vaughan": "Tue 24-Nov 13:00",
-            "Minneapolis": "Sat 21-Nov 12:00",
-            "Bensenville": "Mon 23-Nov 17:00",
-            "Detroit": "Mon 23-Nov 15:00"
+            "Vancouver": "Tue 15-Dec 18:30",
+            "Edmonton": "Tue 15-Dec 17:00",
+            "Calgary": "Tue 15-Dec 23:00",
+            "Regina": "Wed 16-Dec 17:00",
+            "Winnipeg": "Wed 16-Dec 15:00",
+            "Vaughan": "Sun 20-Dec 13:00",
+            "Minneapolis": "Thu 17-Dec 12:00",
+            "Bensenville": "Fri 18-Dec 17:00",
+            "Detroit": "Fri 18-Dec 15:00"
           }
         },
         {
@@ -217,22 +198,22 @@
           }
         },
         {
-          "vessel": "VISTULA MAERSK",
-          "terminal": "Racine",
-          "eta": "Sun 29-Nov",
-          "etd": "Tue 1-Dec",
-          "railPortCutoff": "Sun 29-Nov",
+          "vessel": "OOCL ST LAWRENCE",
+          "terminal": "Cast",
+          "eta": "Fri 18-Dec",
+          "etd": "Sun 20-Dec",
+          "railPortCutoff": "Fri 18-Dec",
           "comments": "",
           "cutoffs": {
-            "Vancouver": "Sun 22-Nov 18:30",
-            "Edmonton": "Mon 23-Nov 17:00",
-            "Calgary": "Mon 23-Nov 23:00",
-            "Regina": "Tue 24-Nov 17:00",
-            "Winnipeg": "Tue 24-Nov 15:00",
-            "Vaughan": "Thu 26-Nov 13:00",
-            "Minneapolis": "Tue 24-Nov 12:00",
-            "Bensenville": "Wed 25-Nov 00:00",
-            "Detroit": "Wed 25-Nov 15:00"
+            "Vancouver": "Wed 9-Dec 18:30",
+            "Edmonton": "Fri 11-Dec 17:00",
+            "Calgary": "Fri 11-Dec 23:00",
+            "Regina": "Sat 12-Dec 17:00",
+            "Winnipeg": "Sat 12-Dec 15:00",
+            "Vaughan": "Wed 16-Dec 13:00",
+            "Minneapolis": "Sun 13-Dec 12:00",
+            "Bensenville": "Tue 15-Dec 17:00",
+            "Detroit": "Tue 15-Dec 15:00"
           }
         },
         {
@@ -290,6 +271,25 @@
             "Minneapolis": "Tue 15-Dec 12:00",
             "Bensenville": "Wed 16-Dec 00:00",
             "Detroit": "Wed 16-Dec 15:00"
+          }
+        },
+        {
+          "vessel": "VISTULA MAERSK",
+          "terminal": "Racine",
+          "eta": "Sun 3-Jan",
+          "etd": "Tue 5-Jan",
+          "railPortCutoff": "Sun 3-Jan",
+          "comments": "",
+          "cutoffs": {
+            "Vancouver": "Sun 27-Dec 18:30",
+            "Edmonton": "Mon 28-Dec 17:00",
+            "Calgary": "Mon 28-Dec 23:00",
+            "Regina": "Tue 29-Dec 17:00",
+            "Winnipeg": "Tue 29-Dec 15:00",
+            "Vaughan": "Thu 31-Dec 13:00",
+            "Minneapolis": "Tue 29-Dec 12:00",
+            "Bensenville": "Wed 30-Dec 00:00",
+            "Detroit": "Wed 30-Dec 15:00"
           }
         },
         {
@@ -727,7 +727,9 @@
             "Vancouver": "Dec-19"
           }
         }
-      ]
+      ],
+      "parseError": "[montreal-racine] HTTP 429 fetching https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/racine-cutoff.pdf",
+      "notUpdatedAt": "2026-12-03T17:05:57.388Z"
     },
     "montreal-cast": {
       "name": "Montreal — Cast",
@@ -1147,7 +1149,9 @@
             "Vancouver": "Dec-18"
           }
         }
-      ]
+      ],
+      "parseError": "[montreal-cast] HTTP 429 fetching https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/cast-cutoff.pdf",
+      "notUpdatedAt": "2026-12-03T17:05:57.388Z"
     },
     "montreal-viau": {
       "name": "Montreal — Viau",
@@ -1439,13 +1443,15 @@
             "Vancouver": "Dec-15"
           }
         }
-      ]
+      ],
+      "parseError": "[montreal-viau] HTTP 429 fetching https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/viau-cutoff.pdf",
+      "notUpdatedAt": "2026-12-03T17:05:57.388Z"
     },
     "metro-vancouver": {
       "name": "Port of Metro Vancouver",
       "rail": "CPKC",
-      "runDate": "Mon 30-Nov",
-      "generatedAt": "2026-11-30",
+      "runDate": "Wed 2-Dec",
+      "generatedAt": "2026-12-02",
       "cities": [
         "Lachine",
         "Vaughan",
@@ -1511,43 +1517,43 @@
         {
           "vessel": "YM COSMOS",
           "terminal": "Deltaport",
-          "eta": "Sat 12-Dec",
+          "eta": "Sun 13-Dec",
           "etd": "",
-          "railPortCutoff": "Tue 8-Dec",
+          "railPortCutoff": "Wed 9-Dec",
           "comments": "",
           "cutoffs": {
             "Lachine": "Wed 2-Dec 21:00",
             "Vaughan": "Wed 2-Dec 23:00",
-            "Winnipeg": "Fri 4-Dec 15:00",
-            "Regina": "Fri 4-Dec 17:00",
-            "Calgary": "Sun 6-Dec 08:00",
-            "Edmonton": "Sat 5-Dec 17:00",
-            "Vancouver": "Mon 7-Dec 01:00",
+            "Winnipeg": "Sat 5-Dec 15:00",
+            "Regina": "Sat 5-Dec 17:00",
+            "Calgary": "Mon 7-Dec 08:00",
+            "Edmonton": "Sun 6-Dec 17:00",
+            "Vancouver": "Tue 8-Dec 01:00",
             "Detroit": "Tue 1-Dec 15:00",
             "Jeffersonville": "Fri 27-Nov 12:00",
             "Bensenville": "Wed 2-Dec 20:00",
-            "Minneapolis": "Fri 4-Dec 12:00"
+            "Minneapolis": "Sat 5-Dec 12:00"
           }
         },
         {
           "vessel": "YM PLUM",
           "terminal": "Deltaport",
-          "eta": "Sun 20-Dec",
+          "eta": "Tue 22-Dec",
           "etd": "",
-          "railPortCutoff": "Wed 16-Dec",
+          "railPortCutoff": "Fri 18-Dec",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Thu 10-Dec 21:00",
-            "Vaughan": "Thu 10-Dec 23:00",
-            "Winnipeg": "Sat 12-Dec 15:00",
-            "Regina": "Sat 12-Dec 04:00",
-            "Calgary": "Mon 14-Dec 08:00",
-            "Edmonton": "Sun 13-Dec 17:00",
-            "Vancouver": "Tue 15-Dec 01:00",
-            "Detroit": "Wed 9-Dec 15:00",
-            "Jeffersonville": "Sat 5-Dec 12:00",
-            "Bensenville": "Thu 10-Dec 20:00",
-            "Minneapolis": "Sat 12-Dec 12:00"
+            "Lachine": "Sat 12-Dec 21:00",
+            "Vaughan": "Sat 12-Dec 23:00",
+            "Winnipeg": "Mon 14-Dec 15:00",
+            "Regina": "Mon 14-Dec 17:00",
+            "Calgary": "Wed 16-Dec 08:00",
+            "Edmonton": "Tue 15-Dec 17:00",
+            "Vancouver": "Thu 17-Dec 01:00",
+            "Detroit": "Fri 11-Dec 15:00",
+            "Jeffersonville": "Mon 7-Dec 12:00",
+            "Bensenville": "Sat 12-Dec 20:00",
+            "Minneapolis": "Mon 14-Dec 12:00"
           }
         },
         {
@@ -1574,9 +1580,9 @@
         {
           "vessel": "YM TROPHY",
           "terminal": "Deltaport",
-          "eta": "Wed 2-Dec",
+          "eta": "Thu 3-Dec",
           "etd": "",
-          "railPortCutoff": "Tue 1-Dec",
+          "railPortCutoff": "Wed 2-Dec",
           "comments": "",
           "cutoffs": {
             "Lachine": "Mon 23-Nov 21:00",
@@ -1616,22 +1622,22 @@
         {
           "vessel": "ONE FRONTIER",
           "terminal": "Deltaport",
-          "eta": "Mon 14-Dec",
+          "eta": "Tue 15-Dec",
           "etd": "",
-          "railPortCutoff": "Sun 13-Dec",
+          "railPortCutoff": "Mon 14-Dec",
           "comments": "correct service- FP2",
           "cutoffs": {
-            "Lachine": "Sun 6-Dec 21:00",
-            "Vaughan": "Sun 6-Dec 23:00",
-            "Winnipeg": "Mon 7-Dec 15:00",
-            "Regina": "Mon 7-Dec 17:00",
-            "Calgary": "Thu 10-Dec 08:00",
-            "Edmonton": "Wed 9-Dec 17:00",
-            "Vancouver": "Fri 11-Dec 01:00",
+            "Lachine": "Mon 7-Dec 21:00",
+            "Vaughan": "Mon 7-Dec 23:00",
+            "Winnipeg": "Tue 8-Dec 15:00",
+            "Regina": "Tue 8-Dec 17:00",
+            "Calgary": "Fri 11-Dec 08:00",
+            "Edmonton": "Thu 10-Dec 17:00",
+            "Vancouver": "Sat 12-Dec 01:00",
             "Detroit": "Sat 5-Dec 15:00",
             "Jeffersonville": "Mon 30-Nov 12:00",
-            "Bensenville": "Mon 7-Dec 20:00",
-            "Minneapolis": "Mon 7-Dec 12:00"
+            "Bensenville": "Tue 8-Dec 20:00",
+            "Minneapolis": "Tue 8-Dec 12:00"
           }
         },
         {
@@ -1677,41 +1683,20 @@
           }
         },
         {
-          "vessel": "HYUNDAI SUPREME",
-          "terminal": "Deltaport",
-          "eta": "Mon 30-Nov",
-          "etd": "",
-          "railPortCutoff": "Sun 29-Nov",
-          "comments": "",
-          "cutoffs": {
-            "Lachine": "Thu 19-Nov 21:00",
-            "Vaughan": "Thu 19-Nov 23:00",
-            "Winnipeg": "Mon 23-Nov 15:00",
-            "Regina": "Mon 23-Nov 17:00",
-            "Calgary": "Wed 25-Nov 08:00",
-            "Edmonton": "Mon 23-Nov 17:00",
-            "Vancouver": "Fri 27-Nov 01:00",
-            "Detroit": "Tue 17-Nov 15:00",
-            "Jeffersonville": "Fri 13-Nov 12:00",
-            "Bensenville": "Fri 20-Nov 20:00",
-            "Minneapolis": "Mon 23-Nov 12:00"
-          }
-        },
-        {
           "vessel": "MOL COURAGE",
           "terminal": "Deltaport",
-          "eta": "Sun 6-Dec",
+          "eta": "Mon 7-Dec",
           "etd": "",
-          "railPortCutoff": "Sat 5-Dec",
+          "railPortCutoff": "Sun 6-Dec",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Sat 28-Nov 21:00",
+            "Lachine": "Sat 28-Nov 14:45",
             "Vaughan": "Sat 28-Nov 23:00",
             "Winnipeg": "Mon 30-Nov 15:00",
             "Regina": "Mon 30-Nov 17:00",
             "Calgary": "Wed 2-Dec 08:00",
-            "Edmonton": "Mon 30-Nov 08:00",
-            "Vancouver": "Thu 3-Dec 01:00",
+            "Edmonton": "Mon 30-Nov 17:00",
+            "Vancouver": "Fri 4-Dec 01:00",
             "Detroit": "Fri 27-Nov 15:00",
             "Jeffersonville": "Sun 22-Nov 12:00",
             "Bensenville": "Sun 29-Nov 20:00",
@@ -1721,43 +1706,43 @@
         {
           "vessel": "YM WEALTH",
           "terminal": "Deltaport",
-          "eta": "Thu 10-Dec",
+          "eta": "Fri 11-Dec",
           "etd": "",
-          "railPortCutoff": "Wed 9-Dec",
+          "railPortCutoff": "Thu 10-Dec",
           "comments": "",
           "cutoffs": {
             "Lachine": "Wed 2-Dec 21:00",
             "Vaughan": "Wed 2-Dec 23:00",
-            "Winnipeg": "Fri 4-Dec 15:00",
-            "Regina": "Fri 4-Dec 17:00",
-            "Calgary": "Sun 6-Dec 08:00",
-            "Edmonton": "Fri 4-Dec 16:00",
-            "Vancouver": "Mon 7-Dec 01:00",
+            "Winnipeg": "Sat 5-Dec 15:00",
+            "Regina": "Sat 5-Dec 04:00",
+            "Calgary": "Mon 7-Dec 08:00",
+            "Edmonton": "Sat 5-Dec 15:00",
+            "Vancouver": "Tue 8-Dec 01:00",
             "Detroit": "Tue 1-Dec 15:00",
             "Jeffersonville": "Fri 27-Nov 12:00",
-            "Bensenville": "Thu 3-Dec 20:00",
-            "Minneapolis": "Fri 4-Dec 12:00"
+            "Bensenville": "Fri 4-Dec 20:00",
+            "Minneapolis": "Sat 5-Dec 12:00"
           }
         },
         {
           "vessel": "HYUNDAI FORWARD",
           "terminal": "Deltaport",
-          "eta": "Tue 15-Dec",
+          "eta": "Fri 18-Dec",
           "etd": "",
-          "railPortCutoff": "Mon 14-Dec",
+          "railPortCutoff": "Thu 17-Dec",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Mon 7-Dec 21:00",
-            "Vaughan": "Mon 7-Dec 23:00",
-            "Winnipeg": "Wed 9-Dec 15:00",
-            "Regina": "Wed 9-Dec 17:00",
-            "Calgary": "Fri 11-Dec 08:00",
-            "Edmonton": "Wed 9-Dec 16:00",
-            "Vancouver": "Sat 12-Dec 01:00",
-            "Detroit": "Sat 5-Dec 15:00",
+            "Lachine": "Thu 10-Dec 21:00",
+            "Vaughan": "Thu 10-Dec 23:00",
+            "Winnipeg": "Sat 12-Dec 15:00",
+            "Regina": "Sat 12-Dec 04:00",
+            "Calgary": "Mon 14-Dec 08:00",
+            "Edmonton": "Sat 12-Dec 15:00",
+            "Vancouver": "Tue 15-Dec 01:00",
+            "Detroit": "Wed 9-Dec 15:00",
             "Jeffersonville": "Wed 2-Dec 12:00",
-            "Bensenville": "Tue 8-Dec 20:00",
-            "Minneapolis": "Wed 9-Dec 12:00"
+            "Bensenville": "Fri 11-Dec 20:00",
+            "Minneapolis": "Sat 12-Dec 12:00"
           }
         },
         {
@@ -1770,7 +1755,7 @@
           "cutoffs": {
             "Lachine": "Sun 20-Dec 14:45",
             "Vaughan": "Sun 20-Dec 23:00",
-            "Winnipeg": "Tue 22-Dec 16:00",
+            "Winnipeg": "Tue 22-Dec 15:00",
             "Regina": "Tue 22-Dec 17:00",
             "Calgary": "Thu 24-Dec 08:00",
             "Edmonton": "Tue 22-Dec 16:00",
@@ -1845,27 +1830,6 @@
           }
         },
         {
-          "vessel": "MAERSK TAIKUNG",
-          "terminal": "Centerm",
-          "eta": "Tue 1-Dec",
-          "etd": "",
-          "railPortCutoff": "Sun 29-Nov",
-          "comments": "",
-          "cutoffs": {
-            "Lachine": "Tue 17-Nov 21:00",
-            "Vaughan": "Tue 17-Nov 22:00",
-            "Winnipeg": "Thu 19-Nov 15:00",
-            "Regina": "Thu 19-Nov 17:00",
-            "Calgary": "Fri 20-Nov 08:00",
-            "Edmonton": "Thu 19-Nov 17:00",
-            "Vancouver": "Fri 20-Nov 01:00",
-            "Detroit": "Fri 13-Nov 15:00",
-            "Jeffersonville": "Tue 10-Nov 00:00",
-            "Bensenville": "Tue 17-Nov 16:00",
-            "Minneapolis": "Wed 18-Nov 12:00"
-          }
-        },
-        {
           "vessel": "MAERSK LIMA",
           "terminal": "Centerm",
           "eta": "Sun 6-Dec",
@@ -1881,7 +1845,7 @@
             "Edmonton": "Wed 25-Nov 17:00",
             "Vancouver": "Sat 28-Nov 01:00",
             "Detroit": "Thu 19-Nov 06:00",
-            "Jeffersonville": "Tue 17-Nov 12:00",
+            "Jeffersonville": "Tue 17-Nov 00:00",
             "Bensenville": "Mon 23-Nov 16:00",
             "Minneapolis": "Tue 24-Nov 12:00"
           }
@@ -1910,72 +1874,72 @@
         {
           "vessel": "MAERSK SHEERNESS",
           "terminal": "Centerm",
-          "eta": "Fri 18-Dec",
+          "eta": "Sat 19-Dec",
           "etd": "",
-          "railPortCutoff": "Wed 16-Dec",
+          "railPortCutoff": "Thu 17-Dec",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Tue 8-Dec 21:00",
-            "Vaughan": "Tue 8-Dec 22:00",
-            "Winnipeg": "Thu 10-Dec 15:00",
-            "Regina": "Thu 10-Dec 17:00",
-            "Calgary": "Fri 11-Dec 08:00",
-            "Edmonton": "Thu 10-Dec 17:00",
-            "Vancouver": "Fri 11-Dec 01:00",
-            "Detroit": "Fri 4-Dec 15:00",
+            "Lachine": "Wed 9-Dec 21:00",
+            "Vaughan": "Wed 9-Dec 23:00",
+            "Winnipeg": "Fri 11-Dec 15:00",
+            "Regina": "Fri 11-Dec 17:00",
+            "Calgary": "Sat 12-Dec 08:00",
+            "Edmonton": "Fri 11-Dec 17:00",
+            "Vancouver": "Sat 12-Dec 01:00",
+            "Detroit": "Sat 5-Dec 15:00",
             "Jeffersonville": "Wed 2-Dec 12:00",
-            "Bensenville": "Tue 8-Dec 16:00",
-            "Minneapolis": "Wed 9-Dec 12:00"
+            "Bensenville": "Wed 9-Dec 20:00",
+            "Minneapolis": "Thu 10-Dec 12:00"
           }
         },
         {
           "vessel": "RDO BRISBANE",
           "terminal": "Centerm",
-          "eta": "Sat 26-Dec",
+          "eta": "Sun 27-Dec",
           "etd": "",
-          "railPortCutoff": "Thu 24-Dec",
+          "railPortCutoff": "Fri 25-Dec",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Wed 16-Dec 21:00",
-            "Vaughan": "Wed 16-Dec 23:00",
-            "Winnipeg": "Fri 18-Dec 15:00",
-            "Regina": "Fri 18-Dec 17:00",
-            "Calgary": "Sat 19-Dec 08:00",
-            "Edmonton": "Fri 18-Dec 17:00",
-            "Vancouver": "Sat 19-Dec 01:00",
-            "Detroit": "Sat 12-Dec 15:00",
-            "Jeffersonville": "Thu 10-Dec 12:00",
-            "Bensenville": "Wed 16-Dec 20:00",
-            "Minneapolis": "Thu 17-Dec 12:00"
+            "Lachine": "Thu 17-Dec 21:00",
+            "Vaughan": "Thu 17-Dec 23:00",
+            "Winnipeg": "Sat 19-Dec 15:00",
+            "Regina": "Sat 19-Dec 17:00",
+            "Calgary": "Sun 20-Dec 08:00",
+            "Edmonton": "Sat 19-Dec 17:00",
+            "Vancouver": "Sun 20-Dec 01:00",
+            "Detroit": "Sat 12-Dec 06:00",
+            "Jeffersonville": "Fri 11-Dec 12:00",
+            "Bensenville": "Thu 17-Dec 20:00",
+            "Minneapolis": "Fri 18-Dec 12:00"
           }
         },
         {
-          "vessel": "SANTA BARBARA",
+          "vessel": "MAERSK STEPNICA",
           "terminal": "Centerm",
-          "eta": "Tue 1-Dec",
+          "eta": "Mon 4-Jan",
           "etd": "",
-          "railPortCutoff": "Sun 29-Nov",
+          "railPortCutoff": "Sat 2-Jan",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Fri 20-Nov 21:00",
-            "Vaughan": "Fri 20-Nov 23:00",
-            "Winnipeg": "Sun 22-Nov 15:00",
-            "Regina": "Sun 22-Nov 17:00",
-            "Calgary": "Mon 23-Nov 22:00",
-            "Edmonton": "Sun 22-Nov 17:00",
-            "Vancouver": "Mon 23-Nov 07:00",
-            "Detroit": "Mon 16-Nov 15:00",
-            "Jeffersonville": "Sat 14-Nov 12:00",
-            "Bensenville": "Fri 20-Nov 20:00",
-            "Minneapolis": "Sat 21-Nov 12:00"
+            "Lachine": "Fri 25-Dec 21:00",
+            "Vaughan": "Fri 25-Dec 23:00",
+            "Winnipeg": "Sun 27-Dec 15:00",
+            "Regina": "Sun 27-Dec 17:00",
+            "Calgary": "Mon 28-Dec 08:00",
+            "Edmonton": "Sun 27-Dec 17:00",
+            "Vancouver": "Mon 28-Dec 01:00",
+            "Detroit": "Mon 21-Dec 15:00",
+            "Jeffersonville": "Sat 19-Dec 12:00",
+            "Bensenville": "Fri 25-Dec 20:00",
+            "Minneapolis": "Sat 26-Dec 12:00"
           }
         },
         {
           "vessel": "MAERSK TORINO",
           "terminal": "Centerm",
-          "eta": "Tue 8-Dec",
+          "eta": "Wed 9-Dec",
           "etd": "",
-          "railPortCutoff": "Sun 6-Dec",
+          "railPortCutoff": "Mon 7-Dec",
           "comments": "",
           "cutoffs": {
             "Lachine": "Sat 28-Nov 21:00",
@@ -2055,6 +2019,27 @@
           }
         },
         {
+          "vessel": "SANTA RITA",
+          "terminal": "Centerm",
+          "eta": "Thu 7-Jan",
+          "etd": "",
+          "railPortCutoff": "Tue 5-Jan",
+          "comments": "",
+          "cutoffs": {
+            "Lachine": "Mon 28-Dec 21:00",
+            "Vaughan": "Mon 28-Dec 23:00",
+            "Winnipeg": "Wed 30-Dec 15:00",
+            "Regina": "Wed 30-Dec 17:00",
+            "Calgary": "Thu 31-Dec 22:00",
+            "Edmonton": "Wed 30-Dec 17:00",
+            "Vancouver": "Thu 31-Dec 07:00",
+            "Detroit": "Thu 24-Dec 15:00",
+            "Jeffersonville": "Tue 22-Dec 00:00",
+            "Bensenville": "Mon 28-Dec 20:00",
+            "Minneapolis": "Tue 29-Dec 12:00"
+          }
+        },
+        {
           "vessel": "CAPE SOUNIO",
           "terminal": "Deltaport",
           "eta": "Tue 8-Dec",
@@ -2078,43 +2063,43 @@
         {
           "vessel": "MSC DENISSE X",
           "terminal": "Deltaport",
-          "eta": "Fri 11-Dec",
+          "eta": "Sat 12-Dec",
           "etd": "",
-          "railPortCutoff": "Thu 10-Dec",
+          "railPortCutoff": "Fri 11-Dec",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Thu 3-Dec 21:00",
-            "Vaughan": "Thu 3-Dec 23:00",
-            "Winnipeg": "Fri 4-Dec 15:00",
-            "Regina": "Fri 4-Dec 17:00",
-            "Calgary": "Mon 7-Dec 08:00",
-            "Edmonton": "Sun 6-Dec 17:00",
-            "Vancouver": "Tue 8-Dec 01:00",
+            "Lachine": "Fri 4-Dec 21:00",
+            "Vaughan": "Fri 4-Dec 22:00",
+            "Winnipeg": "Sat 5-Dec 15:00",
+            "Regina": "Sat 5-Dec 17:00",
+            "Calgary": "Tue 8-Dec 08:00",
+            "Edmonton": "Mon 7-Dec 17:00",
+            "Vancouver": "Wed 9-Dec 01:00",
             "Detroit": "Wed 2-Dec 15:00",
             "Jeffersonville": "Mon 23-Nov 12:00",
-            "Bensenville": "Fri 4-Dec 20:00",
-            "Minneapolis": "Fri 4-Dec 12:00"
+            "Bensenville": "Sat 5-Dec 16:00",
+            "Minneapolis": "Sat 5-Dec 12:00"
           }
         },
         {
           "vessel": "MSC PISA",
           "terminal": "Deltaport",
-          "eta": "Thu 17-Dec",
+          "eta": "Wed 16-Dec",
           "etd": "",
-          "railPortCutoff": "Wed 16-Dec",
+          "railPortCutoff": "Tue 15-Dec",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Wed 9-Dec 21:00",
-            "Vaughan": "Wed 9-Dec 23:00",
-            "Winnipeg": "Thu 10-Dec 15:00",
-            "Regina": "Thu 10-Dec 17:00",
-            "Calgary": "Sun 13-Dec 08:00",
-            "Edmonton": "Sat 12-Dec 17:00",
-            "Vancouver": "Mon 14-Dec 01:00",
-            "Detroit": "Tue 8-Dec 15:00",
-            "Jeffersonville": "Thu 3-Dec 12:00",
-            "Bensenville": "Thu 10-Dec 20:00",
-            "Minneapolis": "Thu 10-Dec 12:00"
+            "Lachine": "Tue 8-Dec 21:00",
+            "Vaughan": "Tue 8-Dec 23:00",
+            "Winnipeg": "Wed 9-Dec 15:00",
+            "Regina": "Wed 9-Dec 17:00",
+            "Calgary": "Sat 12-Dec 08:00",
+            "Edmonton": "Fri 11-Dec 17:00",
+            "Vancouver": "Sun 13-Dec 01:00",
+            "Detroit": "Mon 7-Dec 15:00",
+            "Jeffersonville": "Wed 2-Dec 12:00",
+            "Bensenville": "Wed 9-Dec 20:00",
+            "Minneapolis": "Wed 9-Dec 12:00"
           }
         },
         {
@@ -2141,22 +2126,22 @@
         {
           "vessel": "MSC ROMA",
           "terminal": "Deltaport",
-          "eta": "Sat 26-Dec",
+          "eta": "Thu 24-Dec",
           "etd": "",
-          "railPortCutoff": "Fri 25-Dec",
+          "railPortCutoff": "Wed 23-Dec",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Fri 18-Dec 18:00",
-            "Vaughan": "Fri 18-Dec 23:00",
-            "Winnipeg": "Sat 19-Dec 15:00",
-            "Regina": "Sat 19-Dec 17:00",
-            "Calgary": "Tue 22-Dec 08:00",
-            "Edmonton": "Mon 21-Dec 17:00",
-            "Vancouver": "Wed 23-Dec 01:00",
-            "Detroit": "Thu 17-Dec 15:00",
-            "Jeffersonville": "Sat 12-Dec 12:00",
-            "Bensenville": "Sat 19-Dec 16:00",
-            "Minneapolis": "Sat 19-Dec 12:00"
+            "Lachine": "Wed 16-Dec 21:00",
+            "Vaughan": "Wed 16-Dec 23:00",
+            "Winnipeg": "Thu 17-Dec 15:00",
+            "Regina": "Thu 17-Dec 17:00",
+            "Calgary": "Sun 20-Dec 08:00",
+            "Edmonton": "Sat 19-Dec 17:00",
+            "Vancouver": "Mon 21-Dec 01:00",
+            "Detroit": "Tue 15-Dec 15:00",
+            "Jeffersonville": "Thu 10-Dec 12:00",
+            "Bensenville": "Thu 17-Dec 20:00",
+            "Minneapolis": "Thu 17-Dec 12:00"
           }
         },
         {
@@ -2183,18 +2168,18 @@
         {
           "vessel": "COSCO JEDDAH",
           "terminal": "Centerm",
-          "eta": "Tue 8-Dec",
+          "eta": "Thu 10-Dec",
           "etd": "",
-          "railPortCutoff": "Mon 7-Dec",
+          "railPortCutoff": "Wed 9-Dec",
           "comments": "",
           "cutoffs": {
             "Lachine": "Mon 30-Nov 21:00",
             "Vaughan": "Mon 30-Nov 22:00",
             "Winnipeg": "Wed 2-Dec 15:00",
             "Regina": "Wed 2-Dec 17:00",
-            "Calgary": "Thu 3-Dec 22:00",
+            "Calgary": "Sat 5-Dec 22:00",
             "Edmonton": "Wed 2-Dec 17:00",
-            "Vancouver": "Thu 3-Dec 07:00",
+            "Vancouver": "Sat 5-Dec 07:00",
             "Detroit": "Tue 24-Nov 15:00",
             "Jeffersonville": "Sun 22-Nov 12:00",
             "Bensenville": "Mon 30-Nov 16:00",
@@ -2204,43 +2189,43 @@
         {
           "vessel": "XIN SHAN TOU",
           "terminal": "Centerm",
-          "eta": "Mon 14-Dec",
+          "eta": "Tue 15-Dec",
           "etd": "",
-          "railPortCutoff": "Sun 13-Dec",
+          "railPortCutoff": "Mon 14-Dec",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Sun 6-Dec 21:00",
-            "Vaughan": "Sun 6-Dec 23:00",
-            "Winnipeg": "Tue 8-Dec 15:00",
-            "Regina": "Tue 8-Dec 17:00",
-            "Calgary": "Wed 9-Dec 22:00",
-            "Edmonton": "Tue 8-Dec 17:00",
-            "Vancouver": "Wed 9-Dec 07:00",
+            "Lachine": "Mon 7-Dec 21:00",
+            "Vaughan": "Mon 7-Dec 22:00",
+            "Winnipeg": "Wed 9-Dec 15:00",
+            "Regina": "Wed 9-Dec 17:00",
+            "Calgary": "Thu 10-Dec 22:00",
+            "Edmonton": "Wed 9-Dec 17:00",
+            "Vancouver": "Thu 10-Dec 07:00",
             "Detroit": "Wed 2-Dec 15:00",
             "Jeffersonville": "Mon 30-Nov 00:00",
-            "Bensenville": "Sun 6-Dec 20:00",
-            "Minneapolis": "Mon 7-Dec 12:00"
+            "Bensenville": "Mon 7-Dec 16:00",
+            "Minneapolis": "Tue 8-Dec 12:00"
           }
         },
         {
           "vessel": "XIN YING KOU",
           "terminal": "Centerm",
-          "eta": "Fri 18-Dec",
+          "eta": "Sat 19-Dec",
           "etd": "",
-          "railPortCutoff": "Thu 17-Dec",
+          "railPortCutoff": "Fri 18-Dec",
           "comments": "",
           "cutoffs": {
-            "Lachine": "Thu 10-Dec 21:00",
-            "Vaughan": "Thu 10-Dec 23:00",
-            "Winnipeg": "Sat 12-Dec 15:00",
-            "Regina": "Sat 12-Dec 17:00",
-            "Calgary": "Sun 13-Dec 22:00",
-            "Edmonton": "Sat 12-Dec 17:00",
-            "Vancouver": "Sun 13-Dec 07:00",
-            "Detroit": "Sat 5-Dec 15:00",
-            "Jeffersonville": "Fri 4-Dec 12:00",
-            "Bensenville": "Thu 10-Dec 20:00",
-            "Minneapolis": "Fri 11-Dec 12:00"
+            "Lachine": "Fri 11-Dec 21:00",
+            "Vaughan": "Fri 11-Dec 23:00",
+            "Winnipeg": "Sun 13-Dec 15:00",
+            "Regina": "Sun 13-Dec 17:00",
+            "Calgary": "Mon 14-Dec 22:00",
+            "Edmonton": "Sun 13-Dec 17:00",
+            "Vancouver": "Mon 14-Dec 07:00",
+            "Detroit": "Mon 7-Dec 15:00",
+            "Jeffersonville": "Sat 5-Dec 12:00",
+            "Bensenville": "Fri 11-Dec 20:00",
+            "Minneapolis": "Sat 12-Dec 12:00"
           }
         },
         {
@@ -2265,33 +2250,12 @@
           }
         },
         {
-          "vessel": "OOCL SAN FRANCISCO",
-          "terminal": "Vanterm",
-          "eta": "Tue 1-Dec",
-          "etd": "",
-          "railPortCutoff": "Mon 30-Nov",
-          "comments": "correct service- PNW4",
-          "cutoffs": {
-            "Lachine": "Mon 23-Nov 21:00",
-            "Vaughan": "Mon 23-Nov 23:00",
-            "Winnipeg": "Wed 25-Nov 15:00",
-            "Regina": "Wed 25-Nov 17:00",
-            "Calgary": "Thu 26-Nov 22:00",
-            "Edmonton": "Wed 25-Nov 17:00",
-            "Vancouver": "Fri 27-Nov 07:00",
-            "Detroit": "Sat 21-Nov 15:00",
-            "Jeffersonville": "Mon 16-Nov 12:00",
-            "Bensenville": "Mon 23-Nov 20:00",
-            "Minneapolis": "Tue 24-Nov 12:00"
-          }
-        },
-        {
           "vessel": "OOCL SEATTLE",
           "terminal": "Vanterm",
           "eta": "Wed 16-Dec",
           "etd": "",
           "railPortCutoff": "Tue 15-Dec",
-          "comments": "",
+          "comments": "correct service- PNW4",
           "cutoffs": {
             "Lachine": "Tue 8-Dec 21:00",
             "Vaughan": "Tue 8-Dec 23:00",
@@ -2437,8 +2401,8 @@
     "saint-john": {
       "name": "Port of Saint John",
       "rail": "CPKC",
-      "runDate": "Mon 30-Nov",
-      "generatedAt": "2026-11-30",
+      "runDate": "Wed 2-Dec",
+      "generatedAt": "2026-12-02",
       "cities": [
         "Vancouver",
         "Edmonton",
@@ -2539,23 +2503,23 @@
           }
         },
         {
-          "vessel": "MAERSK FREDERICIA",
+          "vessel": "SUAPE EXPRESS",
           "terminal": "St John",
-          "eta": "Mon 30-Nov",
-          "etd": "Mon 30-Nov",
-          "railPortCutoff": "Sun 29-Nov",
+          "eta": "Sun 27-Dec",
+          "etd": "Tue 29-Dec",
+          "railPortCutoff": "Sat 26-Dec",
           "comments": "",
           "cutoffs": {
-            "Vancouver": "Wed 18-Nov 20:30",
-            "Edmonton": "Wed 18-Nov 17:00",
-            "Calgary": "Wed 18-Nov 23:00",
-            "Regina": "Thu 19-Nov 17:00",
-            "Winnipeg": "Thu 19-Nov 15:00",
-            "Vaughan": "Mon 23-Nov 17:00",
-            "Minneapolis": "Fri 20-Nov 12:00",
-            "Bensenville": "Sat 21-Nov 17:00",
-            "Detroit": "Sat 21-Nov 15:00",
-            "Lachine": "Mon 23-Nov 17:00"
+            "Vancouver": "Wed 16-Dec 20:30",
+            "Edmonton": "Wed 16-Dec 17:00",
+            "Calgary": "Wed 16-Dec 23:00",
+            "Regina": "Thu 17-Dec 17:00",
+            "Winnipeg": "Thu 17-Dec 15:00",
+            "Vaughan": "Mon 21-Dec 17:00",
+            "Minneapolis": "Fri 18-Dec 12:00",
+            "Bensenville": "Sat 19-Dec 17:00",
+            "Detroit": "Sat 19-Dec 15:00",
+            "Lachine": "Mon 21-Dec 17:00"
           }
         },
         {
@@ -2564,7 +2528,7 @@
           "eta": "Mon 7-Dec",
           "etd": "Mon 7-Dec",
           "railPortCutoff": "Sun 6-Dec",
-          "comments": "803",
+          "comments": "",
           "cutoffs": {
             "Vancouver": "Wed 25-Nov 20:30",
             "Edmonton": "Wed 25-Nov 17:00",
@@ -2584,7 +2548,7 @@
           "eta": "Mon 14-Dec",
           "etd": "Mon 14-Dec",
           "railPortCutoff": "Sun 13-Dec",
-          "comments": "",
+          "comments": "803",
           "cutoffs": {
             "Vancouver": "Wed 2-Dec 20:30",
             "Edmonton": "Wed 2-Dec 17:00",
@@ -3282,7 +3246,9 @@
             "ARCADIA": "20-Dec"
           }
         }
-      ]
+      ],
+      "parseError": "[prince-rupert] HTTP 429 fetching https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/princerupert-cutoff-erd.pdf",
+      "notUpdatedAt": "2026-12-03T17:05:57.388Z"
     },
     "centerm": {
       "name": "Centerm",
@@ -3864,7 +3830,9 @@
             "SASKATOON": "Dec-20"
           }
         }
-      ]
+      ],
+      "parseError": "[centerm] HTTP 429 fetching https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/centerm-cutoff-erd.pdf",
+      "notUpdatedAt": "2026-12-03T17:05:57.388Z"
     }
   }
 }
