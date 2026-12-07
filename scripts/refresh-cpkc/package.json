@@ -9,7 +9,7 @@
     "test": "node --test refresh.test.mjs"
   },
   "dependencies": {
+    "node-html-parser": "^9.0.15",
     "pdfjs-dist": "^4.7.76"
   }
 }
-

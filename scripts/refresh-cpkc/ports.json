@@ -9,22 +9,19 @@
     "slug": "montreal-racine",
     "name": "Montreal — Racine",
     "rail": "CN",
-    "parser": "cn",
-    "url": "https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/racine-cutoff.pdf"
+    "parser": "cn"
   },
   {
     "slug": "montreal-cast",
     "name": "Montreal — Cast",
     "rail": "CN",
-    "parser": "cn",
-    "url": "https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/cast-cutoff.pdf"
+    "parser": "cn"
   },
   {
     "slug": "montreal-viau",
     "name": "Montreal — Viau",
     "rail": "CN",
-    "parser": "cn",
-    "url": "https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/viau-cutoff.pdf"
+    "parser": "cn"
   },
   {
     "slug": "metro-vancouver",
@@ -42,14 +39,12 @@
     "slug": "prince-rupert",
     "name": "Prince Rupert",
     "rail": "CN",
-    "parser": "cn",
-    "url": "https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/princerupert-cutoff-erd.pdf"
+    "parser": "cn"
   },
   {
     "slug": "centerm",
     "name": "Centerm",
     "rail": "CN",
-    "parser": "cn",
-    "url": "https://www.cn.ca/-/media/files/customer-centre/port-cutoffs/centerm-cutoff-erd.pdf"
+    "parser": "cn"
   }
 ]

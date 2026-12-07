@@ -1,6 +1,24 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseCN, parseCPKC } from './refresh.mjs';
+import { findCNScheduleLinks, parseCN, parseCPKC, validatePublishedDate } from './refresh.mjs';
+
+test('CN follows the current PDF link and preserves its version parameter', () => {
+  const pdf = 'https://cnr-p-001.sitecorecontenthub.cloud/api/public/content/new-asset?v=next&lang=en';
+  const links = findCNScheduleLinks(`
+    <a href="/-/media/files/customer-centre/port-cutoffs/racine-cutoff.pdf">Montreal - Racine</a>
+    <a href="${pdf.replace('&', '&amp;')}" download><span> Montreal &ndash; Racine </span></a>
+    <a href="${pdf.replace('&', '&amp;')}" download>Montreal - Racine</a>
+  `, 'https://ecprod.cn.ca/corp/en/customer-centre/reports/ports-exports-cutoffs');
+  assert.deepEqual([...links.get('montreal - racine')], [pdf]);
+});
+
+test('refresh rejects missing, invalid and older PDF publication dates', () => {
+  assert.throws(() => validatePublishedDate('', '2026-12-07'), /Could not read/);
+  assert.throws(() => validatePublishedDate('2026-11-31', '2026-11-30'), /Could not read/);
+  assert.throws(() => validatePublishedDate('2026-12-04', '2026-12-07'), /older than/);
+  assert.doesNotThrow(() => validatePublishedDate('2026-12-07', '2026-12-07'));
+  assert.doesNotThrow(() => validatePublishedDate('2026-12-08', '2026-12-07'));
+});
 
 const item = (s, x, y) => ({ s, x, y });
 const cnPage = [

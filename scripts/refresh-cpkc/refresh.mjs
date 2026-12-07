@@ -1,4 +1,4 @@
-// Downloads each configured CPKC port-schedule PDF, parses the table by text
+// Downloads each configured CPKC/CN port-schedule PDF, parses the table by text
 // x/y coordinates, and writes a JSON snapshot the frontend bundles at build time.
 //
 // The layout is an Excel->PDF export: every table cell is emitted as a single
@@ -16,6 +16,7 @@
 // PDFs instead of fetching: set CPKC_PDF_DIR=/path (files named "<slug>.pdf").
 
 import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
+import { parse } from 'node-html-parser';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve, join } from 'node:path';
@@ -350,17 +351,87 @@ export function parseCN(pages, port) {
 }
 
 const PARSERS = { cpkc: parseCPKC, cn: parseCN };
+const CN_SCHEDULE_PAGES = [
+  'https://ecprod.cn.ca/corp/en/customer-centre/reports/ports-exports-cutoffs',
+  'https://www.cn.ca/en/customer-centre/reports/ports-exports-cutoffs',
+];
+const CN_PDF_HOST = 'cnr-p-001.sitecorecontenthub.cloud';
+const normalizeLinkLabel = label => label.replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim().toLowerCase();
 
-async function fetchPdf(port) {
+export function findCNScheduleLinks(html, pageUrl) {
+  const links = new Map();
+  for (const anchor of parse(html).querySelectorAll('a[href]')) {
+    const href = anchor.getAttribute('href');
+    if (!URL.canParse(href, pageUrl)) continue;
+    const url = new URL(href, pageUrl);
+    if (url.protocol !== 'https:' || url.host !== CN_PDF_HOST || !url.pathname.startsWith('/api/public/content/')) continue;
+    const label = normalizeLinkLabel(anchor.text);
+    if (!links.has(label)) links.set(label, new Set());
+    links.get(label).add(url.href);
+  }
+  return links;
+}
+
+async function fetchSource(url) {
+  const response = await fetch(url, {
+    headers: { 'Cache-Control': 'no-cache' },
+    signal: AbortSignal.timeout(30_000),
+  });
+  if (!response.ok) {
+    await response.body?.cancel();
+    throw new Error(`HTTP ${response.status} fetching ${url}`);
+  }
+  return response;
+}
+
+async function discoverCNSchedules() {
+  const errors = [];
+  for (const pageUrl of CN_SCHEDULE_PAGES) {
+    try {
+      const response = await fetchSource(pageUrl);
+      const links = findCNScheduleLinks(await response.text(), response.url);
+      if (links.size) return links;
+      errors.push(`No schedule links at ${pageUrl}`);
+    } catch (error) {
+      errors.push(error.message);
+    }
+  }
+  throw new Error(`CN schedule page unavailable (${errors.join('; ')})`);
+}
+
+async function fetchPdf(port, cnDiscovery) {
   if (process.env.CPKC_PDF_DIR) {
     const p = join(process.env.CPKC_PDF_DIR, `${port.slug}.pdf`);
     console.log(`[${port.slug}] reading local ${p}`);
     return new Uint8Array(readFileSync(p));
   }
-  console.log(`[${port.slug}] fetching ${port.url}`);
-  const res = await fetch(port.url);
-  if (!res.ok) throw new Error(`[${port.slug}] HTTP ${res.status} fetching ${port.url}`);
-  return new Uint8Array(await res.arrayBuffer());
+
+  let url = port.url;
+  if (port.parser === 'cn') {
+    const { links, error } = await cnDiscovery;
+    if (error) throw error;
+    const matches = links.get(normalizeLinkLabel(port.name));
+    if (matches?.size !== 1) throw new Error(`Expected one PDF link for ${port.name} on the CN schedule page; found ${matches?.size ?? 0}`);
+    [url] = matches; // Keep the version query from CN's current link.
+  }
+
+  console.log(`[${port.slug}] fetching ${url}`);
+  const response = await fetchSource(url);
+  const data = new Uint8Array(await response.arrayBuffer());
+  if (new TextDecoder().decode(data.subarray(0, 5)) !== '%PDF-') {
+    throw new Error(`Expected a PDF from ${url}`);
+  }
+  return data;
+}
+
+export function validatePublishedDate(date, previousDate) {
+  const timestamp = Date.parse(date);
+  if (!Number.isFinite(timestamp) || new Date(timestamp).toISOString().slice(0, 10) !== date) {
+    throw new Error('Could not read the published date from the PDF');
+  }
+  if (previousDate && date < previousDate) {
+    throw new Error(`Published PDF date ${date} is older than the saved date ${previousDate}`);
+  }
 }
 
 async function main() {
@@ -378,14 +449,19 @@ async function main() {
 
   const out = { generatedAt: '', pulledAt: new Date().toISOString(), ports: {} };
   const failures = [];
+  const cnDiscovery = process.env.CPKC_PDF_DIR ? null : discoverCNSchedules().then(
+    links => ({ links }),
+    error => ({ error }),
+  );
 
   for (const port of ports) {
     try {
-      const data = await fetchPdf(port);
+      const data = await fetchPdf(port, cnDiscovery);
       const pages = await loadPages(data);
       const parser = PARSERS[port.parser || 'cpkc'];
       if (!parser) throw new Error(`unknown parser "${port.parser}"`);
       const parsed = parser(pages, port);
+      validatePublishedDate(parsed.generatedAt, prevPorts[port.slug]?.generatedAt);
       out.ports[port.slug] = parsed;   // fresh — no parseError
       console.log(`[${port.slug}] OK — ${parsed.vessels.length} vessels, ${parsed.cities.length} cities, run ${parsed.runDate}`);
     } catch (err) {
@@ -418,12 +494,12 @@ async function main() {
   // allowing the workflow to skip its rebuild, commit, and deployment.
   if (JSON.stringify(out.ports) === JSON.stringify(prevPorts)) {
     console.log('No published dates or schedule data changed; leaving the snapshot untouched.');
-    return;
+  } else {
+    writeFileSync(OUT_PATH, JSON.stringify(out, null, 2) + '\n');
+    console.log(`Wrote ${OUT_PATH}`);
   }
 
-  writeFileSync(OUT_PATH, JSON.stringify(out, null, 2) + '\n');
-  console.log(`Wrote ${OUT_PATH}`);
-  if (failures.length) console.error(`\n⚠ ${failures.length} port(s) failed:\n  ${failures.join('\n  ')}`);
+  if (failures.length) throw new Error(`${failures.length} port(s) failed to refresh:\n  ${failures.join('\n  ')}`);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
