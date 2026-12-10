@@ -22,17 +22,6 @@
       }
     ]
   },
-  "CAPRR": {
-    "mode": "terminal",
-    "terminals": [
-      {
-        "code": "DPWORL 049",
-        "ssys": [
-          "ALL"
-        ]
-      }
-    ]
-  },
   "CAVAN": {
     "mode": "terminal",
     "terminals": [
