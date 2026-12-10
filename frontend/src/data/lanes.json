@@ -312,6 +312,19 @@
     "windowReefer": 0
   },
   {
+    "pol": "CAPRR",
+    "ssy": "ALL",
+    "name": "CINCINNATI, OH",
+    "loccode": "USCVG",
+    "rampMC": "NORFOL 666",
+    "rampCutTime": 0.4166666666666667,
+    "transit": 12,
+    "window": 5,
+    "ssyAdjustment": 0,
+    "reefer": "N",
+    "windowReefer": 0
+  },
+  {
     "pol": "MXLZC",
     "ssy": "ALL",
     "name": "CHICAGO, IL",
