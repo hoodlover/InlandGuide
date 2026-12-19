@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-18",
-  "pulledAt": "2026-12-18T19:48:03.207Z",
+  "pulledAt": "2026-12-19T22:13:23.597Z",
   "ports": {
     "montreal": {
       "name": "Port of Montreal",
@@ -693,7 +693,9 @@
             "Vancouver": "Jan-08"
           }
         }
-      ]
+      ],
+      "parseError": "CN schedule page unavailable (HTTP 403 fetching https://ecprod.cn.ca/corp/en/customer-centre/reports/ports-exports-cutoffs; HTTP 429 fetching https://www.cn.ca/en/customer-centre/reports/ports-exports-cutoffs)",
+      "notUpdatedAt": "2026-12-19T22:13:23.597Z"
     },
     "montreal-cast": {
       "name": "Montreal — Cast",
@@ -1081,7 +1083,9 @@
             "Vancouver": "Jan-08"
           }
         }
-      ]
+      ],
+      "parseError": "CN schedule page unavailable (HTTP 403 fetching https://ecprod.cn.ca/corp/en/customer-centre/reports/ports-exports-cutoffs; HTTP 429 fetching https://www.cn.ca/en/customer-centre/reports/ports-exports-cutoffs)",
+      "notUpdatedAt": "2026-12-19T22:13:23.597Z"
     },
     "montreal-viau": {
       "name": "Montreal — Viau",
@@ -1341,7 +1345,9 @@
             "Vancouver": "Jan-07"
           }
         }
-      ]
+      ],
+      "parseError": "CN schedule page unavailable (HTTP 403 fetching https://ecprod.cn.ca/corp/en/customer-centre/reports/ports-exports-cutoffs; HTTP 429 fetching https://www.cn.ca/en/customer-centre/reports/ports-exports-cutoffs)",
+      "notUpdatedAt": "2026-12-19T22:13:23.597Z"
     },
     "metro-vancouver": {
       "name": "Port of Metro Vancouver",
@@ -3255,8 +3261,8 @@
           }
         }
       ],
-      "parseError": "[prince-rupert] found 0 destinations for 6 columns",
-      "notUpdatedAt": "2026-12-18T19:48:03.207Z"
+      "parseError": "CN schedule page unavailable (HTTP 403 fetching https://ecprod.cn.ca/corp/en/customer-centre/reports/ports-exports-cutoffs; HTTP 429 fetching https://www.cn.ca/en/customer-centre/reports/ports-exports-cutoffs)",
+      "notUpdatedAt": "2026-12-19T22:13:23.597Z"
     },
     "centerm": {
       "name": "Centerm",
@@ -3838,7 +3844,9 @@
             "SASKATOON": "Jan-03"
           }
         }
-      ]
+      ],
+      "parseError": "CN schedule page unavailable (HTTP 403 fetching https://ecprod.cn.ca/corp/en/customer-centre/reports/ports-exports-cutoffs; HTTP 429 fetching https://www.cn.ca/en/customer-centre/reports/ports-exports-cutoffs)",
+      "notUpdatedAt": "2026-12-19T22:13:23.597Z"
     }
   }
 }
