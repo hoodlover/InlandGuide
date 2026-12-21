@@ -270,7 +270,10 @@ export function parseCN(pages, port) {
       .filter(r => r.y > sub.y && r.y < sub.y + 45)
       .map(r => ({
         ...r,
-        items: r.items.filter(it => it.x > cutCols[0] - 90).sort((a, b) => a.x - b.x),
+        // Prince Rupert prints the port name just inside the destination band.
+        items: r.items.filter(it => it.x > cutCols[0] - 90 &&
+          !(it.x < cutCols[0] && it.s.trim().toUpperCase() === name.toUpperCase()))
+          .sort((a, b) => a.x - b.x),
       }))
       .find(r => r.items.length === cutCols.length);
     const destItems = destRow ? destRow.items : [];

@@ -89,3 +89,10 @@ test('CP preserves a railroad calendar typo without failing the entire port', ()
 test('CP rejects non-date text in a cutoff column', () => {
   assert.throws(() => parseCPKC([cpPage('misaligned text')], cpPort), /non-date value/);
 });
+
+test('CN excludes the Prince Rupert port heading beside the first destination', () => {
+  const page = [...cnPage, item('PRINCE RUPERT', 212, 220)];
+  const port = parseCN([page], cnPort);
+  assert.deepEqual(port.cities, ['DETROIT', 'MEMPHIS']);
+  assert.equal(port.vessels[0].erds.DETROIT, '21-Oct');
+});
