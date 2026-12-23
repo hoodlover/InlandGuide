@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22",
-  "pulledAt": "2026-12-22T20:52:25.178Z",
+  "generatedAt": "2026-12-23",
+  "pulledAt": "2026-12-23T20:44:20.634Z",
   "ports": {
     "montreal": {
       "name": "Port of Montreal",
@@ -354,8 +354,8 @@
     "montreal-racine": {
       "name": "Montreal — Racine",
       "rail": "CN",
-      "runDate": "Tue 22-Dec",
-      "generatedAt": "2026-12-22",
+      "runDate": "Wed 23-Dec",
+      "generatedAt": "2026-12-23",
       "cities": [
         "Toronto (Brampton)",
         "Chicago",
@@ -664,33 +664,33 @@
           "terminal": "",
           "eta": "",
           "etd": "",
-          "railPortCutoff": "29-Jan",
+          "railPortCutoff": "30-Jan",
           "comments": "",
           "cutoffs": {
-            "Toronto (Brampton)": "Thu, Jan-28",
-            "Chicago": "Tue, Jan-26",
-            "Detroit": "Tue, Jan-26",
+            "Toronto (Brampton)": "Fri, Jan-29",
+            "Chicago": "Wed, Jan-27",
+            "Detroit": "Wed, Jan-27",
             "Indianapolis": "Fri, Jan-22",
-            "Duluth": "Sun, Jan-17",
+            "Duluth": "Mon, Jan-18",
             "Winnipeg": "Sat, Jan-23",
-            "Calgary": "Tue, Jan-19",
-            "Edmonton": "Thu, Jan-21",
-            "Saskatoon": "Tue, Jan-19",
-            "Regina": "Sat, Jan-16",
-            "Vancouver": "Tue, Jan-19"
+            "Calgary": "Thu, Jan-21",
+            "Edmonton": "Fri, Jan-22",
+            "Saskatoon": "Wed, Jan-20",
+            "Regina": "Sun, Jan-17",
+            "Vancouver": "Wed, Jan-20"
           },
           "erds": {
-            "Toronto (Brampton)": "Jan-24",
-            "Chicago": "Jan-21",
-            "Detroit": "Jan-21",
+            "Toronto (Brampton)": "Jan-25",
+            "Chicago": "Jan-22",
+            "Detroit": "Jan-22",
             "Indianapolis": "Jan-17",
-            "Duluth": "Jan-12",
+            "Duluth": "Jan-13",
             "Winnipeg": "Jan-18",
-            "Calgary": "Jan-14",
-            "Edmonton": "Jan-16",
-            "Saskatoon": "Jan-14",
-            "Regina": "Jan-11",
-            "Vancouver": "Jan-14"
+            "Calgary": "Jan-16",
+            "Edmonton": "Jan-17",
+            "Saskatoon": "Jan-15",
+            "Regina": "Jan-12",
+            "Vancouver": "Jan-15"
           }
         }
       ]
@@ -698,8 +698,8 @@
     "montreal-cast": {
       "name": "Montreal — Cast",
       "rail": "CN",
-      "runDate": "Tue 22-Dec",
-      "generatedAt": "2026-12-22",
+      "runDate": "Wed 23-Dec",
+      "generatedAt": "2026-12-23",
       "cities": [
         "Toronto (Brampton)",
         "Chicago",
@@ -737,28 +737,28 @@
           "railPortCutoff": "23-Dec",
           "comments": "",
           "cutoffs": {
-            "Toronto (Brampton)": "Thu, Jan-28",
+            "Toronto (Brampton)": "Fri, Jan-29",
             "Chicago": "Fri, Jan-01",
-            "Detroit": "Tue, Jan-26",
+            "Detroit": "Wed, Jan-27",
             "Indianapolis": "Fri, Jan-22",
-            "Winnipeg": "Fri, Jan-22",
-            "Calgary": "Tue, Jan-19",
-            "Edmonton": "Thu, Jan-21",
-            "Saskatoon": "Tue, Jan-19",
+            "Winnipeg": "Sun, Jan-24",
+            "Calgary": "Thu, Jan-21",
+            "Edmonton": "Fri, Jan-22",
+            "Saskatoon": "Wed, Jan-20",
             "Regina": "Mon, Jan-18",
-            "Vancouver": "Tue, Jan-19"
+            "Vancouver": "Wed, Jan-20"
           },
           "erds": {
-            "Toronto (Brampton)": "Jan-24",
+            "Toronto (Brampton)": "Jan-25",
             "Chicago": "Dec-27",
-            "Detroit": "Jan-21",
+            "Detroit": "Jan-22",
             "Indianapolis": "Jan-17",
-            "Winnipeg": "Jan-17",
-            "Calgary": "Jan-14",
-            "Edmonton": "Jan-16",
-            "Saskatoon": "Thu, Jan-14",
+            "Winnipeg": "Jan-19",
+            "Calgary": "Jan-16",
+            "Edmonton": "Jan-17",
+            "Saskatoon": "Fri, Jan-15",
             "Regina": "Wed, Jan-13",
-            "Vancouver": "Jan-14"
+            "Vancouver": "Jan-15"
           }
         },
         {
@@ -1086,8 +1086,8 @@
     "montreal-viau": {
       "name": "Montreal — Viau",
       "rail": "CN",
-      "runDate": "Tue 22-Dec",
-      "generatedAt": "2026-12-22",
+      "runDate": "Wed 23-Dec",
+      "generatedAt": "2026-12-23",
       "cities": [
         "Toronto (Brampton)",
         "Chicago",
@@ -1218,7 +1218,7 @@
           "terminal": "",
           "eta": "",
           "etd": "",
-          "railPortCutoff": "02-Jan",
+          "railPortCutoff": "09-Jan",
           "comments": "",
           "cutoffs": {
             "Toronto (Brampton)": "Thu, Feb-04",
@@ -2525,8 +2525,8 @@
     "prince-rupert": {
       "name": "Prince Rupert",
       "rail": "CN",
-      "runDate": "Tue 22-Dec",
-      "generatedAt": "2026-12-22",
+      "runDate": "Wed 23-Dec",
+      "generatedAt": "2026-12-23",
       "cities": [
         "TORONTO (MALPORT)",
         "MONTREAL",
@@ -3321,8 +3321,8 @@
     "centerm": {
       "name": "Centerm",
       "rail": "CN",
-      "runDate": "Tue 22-Dec",
-      "generatedAt": "2026-12-22",
+      "runDate": "Wed 23-Dec",
+      "generatedAt": "2026-12-23",
       "cities": [
         "TORONTO (MALPORT)",
         "MONTREAL",
