@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-23",
-  "pulledAt": "2026-12-23T20:44:20.634Z",
+  "pulledAt": "2026-12-24T01:30:32.619Z",
   "ports": {
     "montreal": {
       "name": "Port of Montreal",
@@ -738,7 +738,7 @@
           "comments": "",
           "cutoffs": {
             "Toronto (Brampton)": "Fri, Jan-29",
-            "Chicago": "Fri, Jan-01",
+            "Chicago": "Wed, Jan-27",
             "Detroit": "Wed, Jan-27",
             "Indianapolis": "Fri, Jan-22",
             "Winnipeg": "Sun, Jan-24",
@@ -750,7 +750,7 @@
           },
           "erds": {
             "Toronto (Brampton)": "Jan-25",
-            "Chicago": "Dec-27",
+            "Chicago": "Jan-22",
             "Detroit": "Jan-22",
             "Indianapolis": "Jan-17",
             "Winnipeg": "Jan-19",
@@ -898,7 +898,7 @@
           "comments": "",
           "cutoffs": {
             "Toronto (Brampton)": "Sun, Jan-10",
-            "Chicago": "Fri, Jan-01",
+            "Chicago": "Fri, Jan-08",
             "Detroit": "Fri, Jan-08",
             "Indianapolis": "Mon, Jan-04",
             "Winnipeg": "Mon, Jan-04",
@@ -910,7 +910,7 @@
           },
           "erds": {
             "Toronto (Brampton)": "Jan-06",
-            "Chicago": "Dec-27",
+            "Chicago": "Jan-03",
             "Detroit": "Jan-03",
             "Indianapolis": "Dec-30",
             "Winnipeg": "Dec-30",
@@ -930,7 +930,7 @@
           "comments": "",
           "cutoffs": {
             "Toronto (Brampton)": "Fri, Jan-15",
-            "Chicago": "Fri, Jan-01",
+            "Chicago": "Wed, Jan-13",
             "Detroit": "Wed, Jan-13",
             "Indianapolis": "Fri, Jan-08",
             "Winnipeg": "Sun, Jan-10",
@@ -942,7 +942,7 @@
           },
           "erds": {
             "Toronto (Brampton)": "Jan-11",
-            "Chicago": "Dec-27",
+            "Chicago": "Jan-08",
             "Detroit": "Jan-08",
             "Indianapolis": "Jan-03",
             "Winnipeg": "Jan-05",
@@ -962,7 +962,7 @@
           "comments": "",
           "cutoffs": {
             "Toronto (Brampton)": "Sun, Jan-17",
-            "Chicago": "Fri, Jan-01",
+            "Chicago": "Fri, Jan-15",
             "Detroit": "Fri, Jan-15",
             "Indianapolis": "Mon, Jan-11",
             "Winnipeg": "Mon, Jan-11",
@@ -974,7 +974,7 @@
           },
           "erds": {
             "Toronto (Brampton)": "Jan-13",
-            "Chicago": "Dec-27",
+            "Chicago": "Jan-10",
             "Detroit": "Jan-10",
             "Indianapolis": "Jan-06",
             "Winnipeg": "Jan-06",
@@ -994,7 +994,7 @@
           "comments": "",
           "cutoffs": {
             "Toronto (Brampton)": "Wed, Jan-20",
-            "Chicago": "Fri, Jan-01",
+            "Chicago": "Sun, Jan-17",
             "Detroit": "Sun, Jan-17",
             "Indianapolis": "Mon, Jan-11",
             "Winnipeg": "Fri, Jan-15",
@@ -1006,7 +1006,7 @@
           },
           "erds": {
             "Toronto (Brampton)": "Jan-16",
-            "Chicago": "Dec-27",
+            "Chicago": "Jan-12",
             "Detroit": "Jan-12",
             "Indianapolis": "Jan-06",
             "Winnipeg": "Jan-10",
@@ -1026,7 +1026,7 @@
           "comments": "",
           "cutoffs": {
             "Toronto (Brampton)": "Fri, Jan-22",
-            "Chicago": "Fri, Jan-01",
+            "Chicago": "Wed, Jan-20",
             "Detroit": "Wed, Jan-20",
             "Indianapolis": "Fri, Jan-15",
             "Winnipeg": "Sun, Jan-17",
@@ -1038,7 +1038,7 @@
           },
           "erds": {
             "Toronto (Brampton)": "Jan-18",
-            "Chicago": "Dec-27",
+            "Chicago": "Jan-15",
             "Detroit": "Jan-15",
             "Indianapolis": "Jan-10",
             "Winnipeg": "Jan-12",
@@ -1058,7 +1058,7 @@
           "comments": "",
           "cutoffs": {
             "Toronto (Brampton)": "Sun, Jan-24",
-            "Chicago": "Fri, Jan-01",
+            "Chicago": "Fri, Jan-22",
             "Detroit": "Fri, Jan-22",
             "Indianapolis": "Mon, Jan-18",
             "Winnipeg": "Mon, Jan-18",
@@ -1070,7 +1070,7 @@
           },
           "erds": {
             "Toronto (Brampton)": "Jan-20",
-            "Chicago": "Dec-27",
+            "Chicago": "Jan-17",
             "Detroit": "Jan-17",
             "Indianapolis": "Jan-13",
             "Winnipeg": "Jan-13",
